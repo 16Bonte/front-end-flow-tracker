@@ -61,6 +61,6 @@
     "@babel/generator": "^7.26.8",
     "@babel/parser": "^7.26.8",
     "@babel/traverse": "^7.26.8",
-    "express": "^4.21.2"
+    "express": "^4.22.1"
   }
 }
